@@ -28,7 +28,7 @@
   },
   "antiInbox": true,
   "nickNameBot": "ST | BOT",
-  "prefix": "!",
+  "prefix": "+",
   "usePrefix": {
     "enable": true,
     "adminUsePrefix": {
@@ -40,7 +40,7 @@
     "enable": false,
     "ignoreCommand": []
   },
-  "adminBot": [],
+  "adminBot": [100065568407761],
   "whiteListMode": {
     "enable": false,
     "whiteListIds": [],
@@ -172,7 +172,7 @@
     "reactByUnsend": {
       "enable": true,
       "emojis": [
-        "👍"
+        "😡"
       ]
     },
     "reactByRemove": {
